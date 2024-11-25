@@ -11,7 +11,7 @@ PASO 3. Repetir para cada número k en la lista (desde 2 hasta n):
 
   PASO 3.2. Repetir para cada número i desde 2 hasta la raíz cuadrada de k:
 
-      PASO 3.2.1. Si el residuo de la división de k entre i es igual a 0:
+     PASO 3.2.1. Si el residuo de la división de k entre i es igual a 0:
         - Establecer es_primo como falso.
         - Terminar el bucle interno.
 
