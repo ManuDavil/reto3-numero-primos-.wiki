@@ -24,20 +24,20 @@ PASO 4. Imprimir la lista de números primos.
 Fin
 
 
-n : entero
-i : entero
+   n : entero
+   i : entero
 
-inicio
-  escribir("Ingrese un número entero n:")
-  leer(n)   // Solicitar el valor de n
-  i := 2    // Inicializar el contador en 2
+   inicio
+     escribir("Ingrese un número entero n:")
+     leer(n)   // Solicitar el valor de n
+     i := 2    // Inicializar el contador en 2
 
-  Mientras (i < n) hacer
-    Si (modulo(n, i) == 0) entonces
-      escribir(i, " es divisor de ", n)
-    sino
-      escribir(i, " no es divisor de ", n)
-    Fin Si
-    i := i + 1   // Incrementar el contador
-  Fin Mientras
-fin
+     Mientras (i < n) hacer
+       Si (modulo(n, i) == 0) entonces
+         escribir(i, " es divisor de ", n)
+       sino
+         escribir(i, " no es divisor de ", n)
+       Fin Si
+       i := i + 1   // Incrementar el contador
+     Fin Mientras
+   fin
