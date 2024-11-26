@@ -39,5 +39,4 @@ Fin
          escribir(i, " no es divisor de ", n)
        Fin Si
        i := i + 1   // Incrementar el contador
-     Fin Mientras
      fin
