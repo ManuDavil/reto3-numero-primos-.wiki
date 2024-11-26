@@ -40,3 +40,7 @@ Fin
        Fin Si
        i := i + 1   // Incrementar el contador
      fin
+
+flujograma: 
+
+https://www.mermaidchart.com/app/projects/f152162e-b1e8-4aac-8539-25ec2369fe09/diagrams/a8e5a6e9-6545-4f54-a0f8-da22ad298e66/version/v0.1/edit
