@@ -24,8 +24,8 @@ PASO 4. Imprimir la lista de números primos.
 Fin
 
 
-   n : entero
-   i : entero
+      n : entero
+      i : entero
 
    inicio
      escribir("Ingrese un número entero n:")
@@ -40,4 +40,4 @@ Fin
        Fin Si
        i := i + 1   // Incrementar el contador
      Fin Mientras
-   fin
+     fin
