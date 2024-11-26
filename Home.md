@@ -27,8 +27,8 @@ Fin
       n : entero
       i : entero
 
-   inicio
-     escribir("Ingrese un número entero n:")
+    inicio
+      escribir("Ingrese un número entero n:")
      leer(n)   // Solicitar el valor de n
      i := 2    // Inicializar el contador en 2
 
